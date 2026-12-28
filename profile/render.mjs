@@ -584,7 +584,10 @@ async function renderStats(config, data, mode) {
           `<rect x="${bx}" y="${by}" width="${blockW}" height="${blockH}" rx="3" fill="${t.squares[0]}"/>`
         );
         if (b < activeCount) {
-          const shadeIdx = Math.min(4, Math.max(1, Math.ceil(((b + 1) / activeCount) * 4)));
+          const shadeIdx =
+            m.value === 0
+              ? 1
+              : Math.min(4, Math.max(1, Math.ceil(((b + 1) / activeCount) * 4)));
           const delay = (colIdx * 0.14 + b * 0.045).toFixed(2);
           blocks.push(
             `<rect class="dropBlock" x="${bx}" y="${by}" width="${blockW}" height="${blockH}" rx="3" fill="${t.squares[shadeIdx]}" style="animation-delay:${delay}s"/>`

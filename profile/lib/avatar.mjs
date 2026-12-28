@@ -21,7 +21,11 @@ export async function buildAvatarGrid(imagePath, crop) {
   }
 
   const { data, info } = await pipeline
-    .resize(40, 40, { fit: 'cover', kernel: 'lanczos3' })
+    .resize(40, 40, {
+      fit: 'contain',
+      background: { r: 255, g: 255, b: 255, alpha: 1 },
+      kernel: 'lanczos3',
+    })
     .raw()
     .toBuffer({ resolveWithObject: true });
 
