@@ -1,0 +1,125 @@
+{
+  "username": "akshad1007",
+  "name": "AVM",
+  "role": "AI & Data Science Student · Building, learning, shipping",
+  "location": "Kopargaon, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 145,
+    "top": 115,
+    "width": 780,
+    "height": 780
+  },
+  "about": [
+    {
+      "message": "feat: diving deep into ML, DL & real-world AI applications",
+      "date": "now"
+    },
+    {
+      "message": "learn: B.Tech CSE (AI & Data Science) at Sanjivani Univ · 8.24 CGPA",
+      "date": "this week"
+    },
+    {
+      "message": "ship: built india-air-quality-analysis & Shoplift-Patrol CV",
+      "date": "last month"
+    },
+    {
+      "message": "init: joined GitHub — turning coffee into code & datasets",
+      "date": "Sep 2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "Java",
+    "C++",
+    "TensorFlow",
+    "scikit-learn",
+    "Pandas",
+    "NumPy",
+    "OpenCV",
+    "Jupyter",
+    "Google Colab",
+    "Git",
+    "Docker",
+    "VS Code",
+    "Vercel",
+    "PyTorch",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "india-air-quality-analysis",
+      "url": "https://github.com/akshad1007/india-air-quality-analysis",
+      "description": "End-to-end analysis of Indian air quality data (2015-2020) with ML-based AQI forecasting.",
+      "language": "Python",
+      "tags": ["ML", "EDA", "AQI"]
+    },
+    {
+      "name": "Shoplift-Patrol",
+      "url": "https://github.com/akshad1007/Shoplift-Patrol",
+      "description": "Analyzes live video to detect suspicious behavior and help prevent retail theft with real-time alerts.",
+      "language": "Python",
+      "tags": ["OpenCV", "Vision", "Alerts"]
+    },
+    {
+      "name": "Java-Swing-Plant-Simulator",
+      "url": "https://github.com/akshad1007/Java-Swing-Plant-Simulator",
+      "description": "Interactive Java Swing virtual plant simulator with watering, growth stages, and custom graphics.",
+      "language": "Java",
+      "tags": ["Java Swing", "GUI", "Simulation"]
+    },
+    {
+      "name": "DSA-Based-Library-Management",
+      "url": "https://github.com/akshad1007/DSA-Based-Library-Management",
+      "description": "C++ Library Management System built with Doubly Linked Lists, Bubble Sort, and Linear Search.",
+      "language": "C++",
+      "tags": ["DSA", "Linked List", "CLI"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "sublabel": "akshadmakhana.vercel.app",
+      "url": "https://akshadmakhana.vercel.app",
+      "icon": "portfolio"
+    },
+    {
+      "label": "GitHub",
+      "sublabel": "@akshad1007",
+      "url": "https://github.com/akshad1007",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sublabel": "in/akshad-makhana",
+      "url": "https://linkedin.com/in/akshad-makhana",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sublabel": "akshadmakhana01@gmail.com",
+      "url": "mailto:akshadmakhana01@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "cardAlt": "#F6EAE2",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#FCE0DC", "#F7C6BF", "#F09C94", "#E66862", "#E1141A", "#BA0F14", "#84080C"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "cardAlt": "#1C0E10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#420A0E", "#620E14", "#881017", "#B41219", "#E1141A", "#F44147", "#FF787C"]
+    }
+  }
+}
