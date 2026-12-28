@@ -164,8 +164,12 @@ async function fetchViaPublicEndpoints(login) {
   const [user, repos, prSearch, issueSearch, contribHtml] = await Promise.all([
     fetchJson(`https://api.github.com/users/${encodeURIComponent(login)}`),
     fetchJson(`https://api.github.com/users/${encodeURIComponent(login)}/repos?per_page=100&type=owner`),
-    fetchJson(`https://api.github.com/search/issues?q=${encodeURIComponent(`author:${login} type:pr`)}&per_page=1`),
-    fetchJson(`https://api.github.com/search/issues?q=${encodeURIComponent(`author:${login} type:issue`)}&per_page=1`),
+    fetchJson(`https://api.github.com/search/issues?q=${encodeURIComponent(`author:${login} type:pr`)}&per_page=1`).catch(
+      () => ({ total_count: 0 })
+    ),
+    fetchJson(`https://api.github.com/search/issues?q=${encodeURIComponent(`author:${login} type:issue`)}&per_page=1`).catch(
+      () => ({ total_count: 0 })
+    ),
     fetch(`https://github.com/users/${encodeURIComponent(login)}/contributions`, {
       headers: { 'User-Agent': 'akshad1007-profile-cards' },
     }).then((r) => {
@@ -275,8 +279,8 @@ async function main() {
     try {
       payload = await fetchViaPublicEndpoints(login);
     } catch (err) {
-      console.log(`Could not fetch public GitHub data (${err.message}). Exiting without error so sample data can be used.`);
-      process.exit(0);
+      console.log(`Could not fetch public GitHub data (${err.message}). Keeping existing/sample data.`);
+      return;
     }
   }
 

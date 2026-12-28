@@ -1,11 +1,14 @@
 import sharp from 'sharp';
 
+const ASCII_RAMP = ['.', ':', '-', '=', '+', '*', '#', '%', '@'];
+
 /**
- * Converts the portrait image into a 40x40 grid of shade indices:
- * -1 = plain background (drawn as empty square)
- * 0..6 = 7 shades of the accent (in light mode 0=lightest..6=darkest; in dark mode 0=darkest..6=brightest)
+ * Converts the portrait image into a cols x rows ASCII grid (default 56x36 to match monospace aspect ratio):
+ * - isBg: true for plain studio backdrop pixels
+ * - char: ASCII density character ('.'..'@@')
+ * - lightShade / darkShade: 0..6 index into theme.avatarShades
  */
-export async function buildAvatarGrid(imagePath, crop) {
+export async function buildAvatarGrid(imagePath, crop, cols = 56, rows = 36) {
   const meta = await sharp(imagePath).metadata();
   const pipeline = sharp(imagePath);
 
@@ -20,10 +23,10 @@ export async function buildAvatarGrid(imagePath, crop) {
     });
   }
 
+  // Compensate for monospace character aspect (~0.6w : 1h) by resizing to cols x rows with stretch fill
   const { data, info } = await pipeline
-    .resize(40, 40, {
-      fit: 'contain',
-      background: { r: 255, g: 255, b: 255, alpha: 1 },
+    .resize(cols, rows, {
+      fit: 'fill',
       kernel: 'lanczos3',
     })
     .raw()
@@ -34,24 +37,26 @@ export async function buildAvatarGrid(imagePath, crop) {
     return [data[off], data[off + 1], data[off + 2]];
   };
 
-  // Estimate studio backdrop color from top corners (3x3 patches)
-  const sampleIndices = [
-    0, 1, 2, 40, 41, 42,
-    37, 38, 39, 77, 78, 79,
+  // Sample top-left and top-right corners to detect studio backdrop color
+  const sampleCoords = [
+    [0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1],
+    [cols - 3, 0], [cols - 2, 0], [cols - 1, 0],
+    [cols - 3, 1], [cols - 2, 1], [cols - 1, 1],
   ];
   let sumR = 0;
   let sumG = 0;
   let sumB = 0;
-  for (const idx of sampleIndices) {
-    const [r, g, b] = rgbAt(idx);
+  for (const [x, y] of sampleCoords) {
+    const [r, g, b] = rgbAt(y * cols + x);
     sumR += r;
     sumG += g;
     sumB += b;
   }
-  const bgR = sumR / sampleIndices.length;
-  const bgG = sumG / sampleIndices.length;
-  const bgB = sumB / sampleIndices.length;
-  const isWhiteBackdrop = Math.min(bgR, bgG, bgB) > 218 && Math.max(bgR, bgG, bgB) - Math.min(bgR, bgG, bgB) < 26;
+  const bgR = sumR / sampleCoords.length;
+  const bgG = sumG / sampleCoords.length;
+  const bgB = sumB / sampleCoords.length;
+  const isWhiteBackdrop =
+    Math.min(bgR, bgG, bgB) > 218 && Math.max(bgR, bgG, bgB) - Math.min(bgR, bgG, bgB) < 26;
 
   const matchesBg = (idx) => {
     const [r, g, b] = rgbAt(idx);
@@ -61,22 +66,23 @@ export async function buildAvatarGrid(imagePath, crop) {
       return minC > 218 && maxC - minC < 26;
     }
     const dist = Math.hypot(r - bgR, g - bgG, b - bgB);
-    // Studio gradient backdrop: match green/neutral hue while protecting warm skin/shirt tones
     return dist < 42 && r - g < 14;
   };
 
-  // Flood-fill from top & upper-side borders so plain studio backgrounds become empty squares
-  const isBg = new Array(40 * 40).fill(false);
+  const total = cols * rows;
+  const isBg = new Array(total).fill(false);
   const queue = [];
-  for (let x = 0; x < 40; x++) {
+
+  for (let x = 0; x < cols; x++) {
     if (matchesBg(x)) {
       isBg[x] = true;
       queue.push(x);
     }
   }
-  for (let y = 1; y < 30; y++) {
-    for (const x of [0, 39]) {
-      const idx = y * 40 + x;
+  const sideMaxY = Math.round(rows * 0.74);
+  for (let y = 1; y < sideMaxY; y++) {
+    for (const x of [0, cols - 1]) {
+      const idx = y * cols + x;
       if (!isBg[idx] && matchesBg(idx)) {
         isBg[idx] = true;
         queue.push(idx);
@@ -87,14 +93,14 @@ export async function buildAvatarGrid(imagePath, crop) {
   let head = 0;
   while (head < queue.length) {
     const cur = queue[head++];
-    const cx = cur % 40;
-    const cy = Math.floor(cur / 40);
+    const cx = cur % cols;
+    const cy = Math.floor(cur / cols);
     const neighbors = [];
     if (cx > 0) neighbors.push(cur - 1);
-    if (cx < 39) neighbors.push(cur + 1);
-    if (cy > 0) neighbors.push(cur - 40);
-    if (cy < 29 || isWhiteBackdrop) {
-      if (cy < 39) neighbors.push(cur + 40);
+    if (cx < cols - 1) neighbors.push(cur + 1);
+    if (cy > 0) neighbors.push(cur - cols);
+    if (cy < sideMaxY - 1 || isWhiteBackdrop) {
+      if (cy < rows - 1) neighbors.push(cur + cols);
     }
     for (const nIdx of neighbors) {
       if (!isBg[nIdx] && matchesBg(nIdx)) {
@@ -104,18 +110,17 @@ export async function buildAvatarGrid(imagePath, crop) {
     }
   }
 
-  // Clean pale anti-aliased fringe when on a white backdrop
   if (isWhiteBackdrop) {
     const rawBg = [...isBg];
-    for (let y = 0; y < 40; y++) {
-      for (let x = 0; x < 40; x++) {
-        const idx = y * 40 + x;
+    for (let y = 0; y < rows; y++) {
+      for (let x = 0; x < cols; x++) {
+        const idx = y * cols + x;
         if (rawBg[idx]) continue;
         const hasBgNeighbor =
           (x > 0 && rawBg[idx - 1]) ||
-          (x < 39 && rawBg[idx + 1]) ||
-          (y > 0 && rawBg[idx - 40]) ||
-          (y < 39 && rawBg[idx + 40]);
+          (x < cols - 1 && rawBg[idx + 1]) ||
+          (y > 0 && rawBg[idx - cols]) ||
+          (y < rows - 1 && rawBg[idx + cols]);
         const [r, g, b] = rgbAt(idx);
         const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
         if (hasBgNeighbor && lum > 130 && Math.max(r, g, b) - Math.min(r, g, b) < 28) {
@@ -126,25 +131,24 @@ export async function buildAvatarGrid(imagePath, crop) {
   }
 
   const luminances = [];
-  for (let i = 0; i < 40 * 40; i++) {
+  for (let i = 0; i < total; i++) {
     if (isBg[i]) continue;
     const [r, g, b] = rgbAt(i);
     luminances.push(0.2126 * r + 0.7152 * g + 0.0722 * b);
   }
 
-  // Compute percentile bounds on foreground pixels for strong contrast
   const sorted = [...luminances].sort((a, b) => a - b);
-  const lowLum = sorted.length ? sorted[Math.floor(sorted.length * 0.05)] : 20;
+  const lowLum = sorted.length ? sorted[Math.floor(sorted.length * 0.04)] : 20;
   const highLum = sorted.length ? sorted[Math.floor(sorted.length * 0.96)] : 220;
   const span = Math.max(20, highLum - lowLum);
 
   const grid = [];
-  for (let y = 0; y < 40; y++) {
+  for (let y = 0; y < rows; y++) {
     const row = [];
-    for (let x = 0; x < 40; x++) {
-      const idx = y * 40 + x;
+    for (let x = 0; x < cols; x++) {
+      const idx = y * cols + x;
       if (isBg[idx]) {
-        row.push({ isBg: true, lightShade: -1, darkShade: -1 });
+        row.push({ isBg: true, char: '.', lightShade: -1, darkShade: -1 });
         continue;
       }
       const [r, g, b] = rgbAt(idx);
@@ -152,7 +156,16 @@ export async function buildAvatarGrid(imagePath, crop) {
       const norm = Math.max(0, Math.min(1, (lum - lowLum) / span));
       const lightShade = Math.min(6, Math.max(0, Math.round((1 - norm) * 6)));
       const darkShade = Math.min(6, Math.max(0, Math.round(norm * 6)));
-      row.push({ isBg: false, lightShade, darkShade });
+      // Light mode: darker feature = denser glyph ('@','#'); dark mode: brighter highlight = denser glyph ('@','#')
+      const lightCharIdx = Math.min(ASCII_RAMP.length - 1, Math.max(1, Math.round((1 - norm) * (ASCII_RAMP.length - 1))));
+      const darkCharIdx = Math.min(ASCII_RAMP.length - 1, Math.max(1, Math.round(norm * (ASCII_RAMP.length - 1))));
+      row.push({
+        isBg: false,
+        lightChar: ASCII_RAMP[lightCharIdx],
+        darkChar: ASCII_RAMP[darkCharIdx],
+        lightShade,
+        darkShade,
+      });
     }
     grid.push(row);
   }
