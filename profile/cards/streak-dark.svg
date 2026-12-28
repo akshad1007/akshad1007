@@ -74,7 +74,7 @@ text {
     <g transform="translate(950, 72)">
       <rect x="0" y="0" width="290" height="58" rx="9" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
       <text x="16" y="23" font-size="11.5" font-weight="700" fill="#A98F8B">Total Contributions</text>
-      <text x="16" y="45" font-size="18" font-weight="700" fill="#FBF3EC">51</text>
+      <text x="16" y="45" font-size="18" font-weight="700" fill="#FBF3EC">52</text>
       <text x="274" y="44" text-anchor="end" font-size="11" font-weight="400" fill="#A98F8B">Dec 28 - Dec 28</text>
 
       <rect x="0" y="68" width="290" height="58" rx="9" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
