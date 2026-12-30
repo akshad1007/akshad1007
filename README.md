@@ -1,29 +1,28 @@
-<div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=akshad1007"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=akshad1007&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180266708%3Fu%3D993a2209362e3e716de5ddf856c9b58851a3b897%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=akshad1007&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180266708%3Fu%3D993a2209362e3e716de5ddf856c9b58851a3b897%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Makhana Akshad Viresh's projects" />
+</picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" /><img width="100%" alt="AVM — AI &amp; Data Science Student · Building, learning, shipping" src="profile/cards/header-light.svg" /></picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=akshad1007&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=akshad1007&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" /><img width="100%" alt="Git log about @akshad1007" src="profile/cards/about-light.svg" /></picture>
+<a href="https://github.com/akshad1007">GitHub</a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" /><img width="100%" alt="Tech stack for @akshad1007" src="profile/cards/stack-light.svg" /></picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=akshad1007&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=akshad1007&mode=dark&v=2026-11-11" width="100%" alt="About Makhana Akshad Viresh: Open-source maintainer" />
+</picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" /><img width="49%" alt="GitHub stats for @akshad1007" src="profile/cards/stats-light.svg" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" /><img width="49%" alt="Top languages for @akshad1007" src="profile/cards/languages-light.svg" /></picture>
+### Up close
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img width="100%" alt="Contribution calendar and streaks for @akshad1007" src="profile/cards/streak-light.svg" /></picture>
+<a href="https://github.com/akshad1007/Hospital-Readmission-Patient-Analytics"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akshad1007&i=0&r=Hospital-Readmission-Patient-Analytics&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akshad1007&i=0&r=Hospital-Readmission-Patient-Analytics&mode=dark&v=2026-11-11" width="49%" alt="Hospital-Readmission-Patient-Analytics: " /></picture></a> <a href="https://github.com/akshad1007/bharatcares-telco-churn-retention"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akshad1007&i=1&r=bharatcares-telco-churn-retention&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akshad1007&i=1&r=bharatcares-telco-churn-retention&mode=dark&v=2026-11-11" width="49%" alt="bharatcares-telco-churn-retention: " /></picture></a>
+<a href="https://github.com/akshad1007/SIH26"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akshad1007&i=2&r=SIH26&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akshad1007&i=2&r=SIH26&mode=dark&v=2026-11-11" width="49%" alt="SIH26: " /></picture></a> <a href="https://github.com/akshad1007/akshad1007"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akshad1007&i=3&r=akshad1007&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akshad1007&i=3&r=akshad1007&mode=dark&v=2026-11-11" width="49%" alt="akshad1007: " /></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" /><img width="100%" alt="Selected repositories" src="profile/cards/projects-heading-light.svg" /></picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=akshad1007&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=akshad1007&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<a href="https://github.com/akshad1007/india-air-quality-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" /><img width="49%" alt="india-air-quality-analysis — End-to-end analysis of Indian air quality data (2015-2020) with ML-based AQI forecasting." src="profile/cards/project-1-light.svg" /></picture></a>
-<a href="https://github.com/akshad1007/Shoplift-Patrol"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" /><img width="49%" alt="Shoplift-Patrol — Analyzes live video to detect suspicious behavior and help prevent retail theft with real-time alerts." src="profile/cards/project-2-light.svg" /></picture></a>
-
-<a href="https://github.com/akshad1007/Java-Swing-Plant-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" /><img width="49%" alt="Java-Swing-Plant-Simulator — Interactive Java Swing virtual plant simulator with watering, growth stages, and custom graphics." src="profile/cards/project-3-light.svg" /></picture></a>
-<a href="https://github.com/akshad1007/DSA-Based-Library-Management"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" /><img width="49%" alt="DSA-Based-Library-Management — C++ Library Management System built with Doubly Linked Lists, Bubble Sort, and Linear Search." src="profile/cards/project-4-light.svg" /></picture></a>
-
-<a href="https://akshadmakhana.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" /><img width="23%" alt="Portfolio: akshadmakhana.vercel.app" src="profile/cards/link-1-light.svg" /></picture></a>
-<a href="https://github.com/akshad1007"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" /><img width="23%" alt="GitHub: @akshad1007" src="profile/cards/link-2-light.svg" /></picture></a>
-<a href="https://linkedin.com/in/akshad-makhana"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" /><img width="23%" alt="LinkedIn: in/akshad-makhana" src="profile/cards/link-3-light.svg" /></picture></a>
-<a href="mailto:akshadmakhana01@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg" /><img width="23%" alt="Email: akshadmakhana01@gmail.com" src="profile/cards/link-4-light.svg" /></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" /><img width="100%" alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" /></picture>
-
-</div>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=akshad1007">GitSkins</a></sub>
