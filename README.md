@@ -1,63 +1,29 @@
-![Profile views](https://komarev.com/ghpvc/?username=akshad1007&label=Profile+views&color=blue&style=flat-square)
-
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Makhana Akshad Viresh</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>## Hi, I'm Akshad 👋
-
-Third-year CSE (AI & Data Science) student at Sanjivani University, Maharashtra.
-
-I build software for real users:
-- Rental tracking and billing app for a local centering-plates business
-- Attendance system for a district-wide campaign across 8 talukas
-- AnantaNetra: LSTM + XGBoost air quality forecasting (published research)
-
-
-🔗 [Portfolio](https://akshadmakhana.vercel.app)</em></em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=akshad1007"><img src="https://www.gitskins.com/api/section/stats?username=akshad1007&theme=github-dark&mode=dark" alt="akshad1007's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=akshad1007&theme=nightowl&hide_border=true&cache_seconds=86400" alt="akshad1007's GitHub Streak"  />
-</p>
-
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=akshad1007&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=akshad1007&theme=github-dark&mode=dark" alt="Makhana Akshad Viresh's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=akshad1007&theme=github-dark&mode=dark" alt="akshad1007's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Makhana%20Akshad%20Viresh" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
 <div align="center">
-  <!---->
-</div>
 
-<p align="center"><sub>Makhana Akshad Viresh</sub></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" /><img width="100%" alt="AVM — AI &amp; Data Science Student · Building, learning, shipping" src="profile/cards/header-light.svg" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" /><img width="100%" alt="Git log about @akshad1007" src="profile/cards/about-light.svg" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" /><img width="100%" alt="Tech stack for @akshad1007" src="profile/cards/stack-light.svg" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" /><img width="49%" alt="GitHub stats for @akshad1007" src="profile/cards/stats-light.svg" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" /><img width="49%" alt="Top languages for @akshad1007" src="profile/cards/languages-light.svg" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img width="100%" alt="Contribution calendar and streaks for @akshad1007" src="profile/cards/streak-light.svg" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" /><img width="100%" alt="Selected repositories" src="profile/cards/projects-heading-light.svg" /></picture>
+
+<a href="https://github.com/akshad1007/india-air-quality-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" /><img width="49%" alt="india-air-quality-analysis — End-to-end analysis of Indian air quality data (2015-2020) with ML-based AQI forecasting." src="profile/cards/project-1-light.svg" /></picture></a>
+<a href="https://github.com/akshad1007/Shoplift-Patrol"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" /><img width="49%" alt="Shoplift-Patrol — Analyzes live video to detect suspicious behavior and help prevent retail theft with real-time alerts." src="profile/cards/project-2-light.svg" /></picture></a>
+
+<a href="https://github.com/akshad1007/Java-Swing-Plant-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" /><img width="49%" alt="Java-Swing-Plant-Simulator — Interactive Java Swing virtual plant simulator with watering, growth stages, and custom graphics." src="profile/cards/project-3-light.svg" /></picture></a>
+<a href="https://github.com/akshad1007/DSA-Based-Library-Management"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" /><img width="49%" alt="DSA-Based-Library-Management — C++ Library Management System built with Doubly Linked Lists, Bubble Sort, and Linear Search." src="profile/cards/project-4-light.svg" /></picture></a>
+
+<a href="https://akshadmakhana.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" /><img width="23%" alt="Portfolio: akshadmakhana.vercel.app" src="profile/cards/link-1-light.svg" /></picture></a>
+<a href="https://github.com/akshad1007"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" /><img width="23%" alt="GitHub: @akshad1007" src="profile/cards/link-2-light.svg" /></picture></a>
+<a href="https://linkedin.com/in/akshad-makhana"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" /><img width="23%" alt="LinkedIn: in/akshad-makhana" src="profile/cards/link-3-light.svg" /></picture></a>
+<a href="mailto:akshadmakhana01@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg" /><img width="23%" alt="Email: akshadmakhana01@gmail.com" src="profile/cards/link-4-light.svg" /></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" /><img width="100%" alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" /></picture>
+
+</div>
